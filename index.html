@@ -1,106 +1,165 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Piyush Kumar | Portfolio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piyush Kumar Patel | Portfolio</title>
+    <link rel="stylesheet" href="Portfolio.css">
+    <!-- Simple Icons for platform logos -->
+    <script src="https://cdn.jsdelivr.net/npm/simple-icons@latest/dist/simple-icons.min.js"></script>
 </head>
 <body>
 
-<!-- NAVBAR -->
-<header class="navbar">
-  <div class="logo">⚡ Piyush Kumar</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+    <div class="container">
 
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="hero-content">
-    <h1>Hi, I am <span>Piyush Kumar</span></h1>
-    <h2>FullStack Developer</h2>
-    <p>
-I am currently learning Full Stack Web Development and building modern, responsive,
-and user-friendly web applications using HTML,CSS,JavaScript, and backend technologies.
-I enjoy solving real-world problems, exploring new tools, and continuously improving my
-development skills through projects and hands-on practice.
-    </p>
+        <!-- HERO SECTION -->
+        <div class="hero">
+            <h2 class="welcome">Welcome to My Portfolio</h2>
+            <div class="profile">
+                <img src="Passports.png" alt="Piyush Kumar Patel">
+            </div>
+            <h1>Hi, I'm Piyush Kumar</h1>
+            <h2 class="subtitle">Developer & Learner</h2>
+            <p>I am currently learning Full Stack Web Development and building modern, responsive, and user-friendly web applications using HTML, CSS, JavaScript, and backend technologies. I enjoy solving real-world problems, exploring new tools, and continuously improving my development skills through projects and hands-on practice.</p>
+        </div>
 
-    <!-- Coding Profiles -->
-   
-    <div class="profiles">
-  <a href="https://github.com/Kpiyush02" target="_blank" class="profile">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
-    <span>GitHub</span>
-  </a>
+        <!-- CONTENT AREA -->
+        <div class="content">
 
-  <a href="https://linkedin.com/in/piyush-kumar02" target="_blank" class="profile">
-  <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
-  <span>LinkedIn</span>
-</a>
+            <!-- QUALIFICATION -->
+            <h3>My Qualification</h3>
+            <table>
+                <thead>
+                    <tr><th colspan="4">Education Records</th></tr>
+                    <tr>
+                        <th>Sno.</th>
+                        <th>Name</th>
+                        <th>Board</th>
+                        <th>Percentage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>10<sup>th</sup></td>
+                        <td>CBSE</td>
+                        <td>61%</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>12<sup>th</sup></td>
+                        <td>BSEB</td>
+                        <td>63%</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>B.Tech</td>
+                        <td>PU</td>
+                        <td>7.0 CGPA</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr><td colspan="4">This table contains the education records.</td></tr>
+                </tfoot>
+            </table>
 
+            <!-- SKILLS -->
+            <h3>My Core Skills & Focus Areas</h3>
+            <div class="skills-grid">
+                <div class="skill-item"><strong>Languages:</strong> Java, SQL, JavaScript, Python (Basic)</div>
+                <div class="skill-item"><strong>Frontend:</strong> HTML5, CSS3, JavaScript</div>
+                <div class="skill-item"><strong>Databases:</strong> PostgreSQL, MongoDB</div>
+                <div class="skill-item"><strong>Cloud & DevOps:</strong> Microsoft Azure, Docker, Git, GitHub</div>
+                <div class="skill-item"><strong>Developer Tools:</strong> VS Code, Postman, Linux/Bash</div>
+            </div>
 
-  <a href="https://leetcode.com/u/Kpiyush_02/" target="_blank" class="profile">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png">
-    <span>LeetCode</span>
-  </a>
+            <!-- ACHIEVEMENTS -->
+            <h3>Achievements</h3>
+            <div class="card-list">
+                <div class="card-item">Solved 70+ Data Structures and Algorithms problems on LeetCode, with a focus on Java implementations.</div>
+                <div class="card-item">Earned the CodeChef Problem Solver Bronze Badge for solving 50+ competitive coding problems.</div>
+                <div class="card-item">Independently designed and shipped 3 responsive web apps (Portfolio, Flipkart Clone, BookMeraShow Clone).</div>
+                <div class="card-item">Maintaining a consistent coding practice routine in Java to sharpen problem-solving speed and accuracy.</div>
+            </div>
+
+            <!-- CERTIFICATIONS -->
+            <h3>Certifications</h3>
+            <div class="card-list">
+                <div class="card-item">DBMS — CodeTantra</div>
+                <div class="card-item">HTML, CSS, JavaScript — Mind Luster</div>
+                <div class="card-item">Operating System — Cisco Networking Academy</div>
+                <div class="card-item">Introduction to Microsoft Azure — Parul University</div>
+            </div>
+
+            <!-- CODING PROFILES -->
+            <h3>Coding Profiles</h3>
+            <div class="coding-grid">
+
+                <a href="https://leetcode.com/u/Kpiyush_02/" target="_blank" class="coding-card leetcode">
+                    <div class="coding-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/LeetCode_logo_white_no_text.svg" alt="LeetCode">
+                    </div>
+                    <h4>LeetCode</h4>
+                </a>
+
+                <a href="https://www.codechef.com/users/kpiyush_02" target="_blank" class="coding-card codechef">
+                    <div class="coding-logo">
+                        <img src="https://images.icon-icons.com/3911/PNG/512/codechef_logo_icon_247320.png" alt="CodeChef">
+                    </div>
+                    <h4>CodeChef</h4>
+                </a>
+
+                <a href="" target="_blank" class="coding-card gfg">
+                    <div class="coding-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/43/GeeksforGeeks.svg" alt="GeeksForGeeks">
+                    </div>
+                    <h4>GeeksForGeeks</h4>
+                </a>
+
+                <a href="https://www.hackerrank.com/profile/Kpiyush_02" target="_blank" class="coding-card hackerrank">
+                    <div class="coding-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/HackerRank_logo.png" alt="HackerRank">
+                    </div>
+                    <h4>HackerRank</h4>
+                </a>
+
+                 <a href="https://codolio.com/profile/Piyush_24" target="_blank" class="coding-card hackerrank">
+                    <div class="coding-logo">
+                        <img src="https://codolio-pt.vercel.app/codolio_assets/gif-owl-transparent.GIF" alt="HackerRank">
+                    </div>
+                    <h4>Codolio</h4>
+                </a>
+
+            </div>
+
+            <!-- CONNECT -->
+            <h3>Let's Connect</h3>
+            <p class="connect-text">
+                You can explore my open-source projects directly on my
+                <a href="https://github.com/Kpiyush02" target="_blank">GitHub Profile</a>, or reach out to me via email for collaboration at
+                <a href="mailto:patelpiyush90804@gmail.com" target="_blank">patelpiyush90804@gmail.com</a>
+            </p>
+        </div>
+        
+          <!-- FOOTER -->
+        <div class="footer-copy">
+            <p>© 2026 Piyush Kumar. All Rights Reserved.</p>
+        </div>
  
-<a href="https://www.codechef.com/users/kpiyush_02" target="_blank" class="profile">
-  <img src="https://images.icon-icons.com/3911/PNG/512/codechef_logo_icon_247320.png" alt="CodeChef">
-  <span>CodeChef</span>
-</a>
+    </div>
 
-</div>
-  </div>
-
-  <div class="hero-image">
-    <img src="passport.png" alt="Profile">
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section class="about" id="about">
-  <h2>About Me</h2>
-  <p>
-    I am an aspiring Full Stack Developer with a strong interest in building complete
-web applications from front-end to back-end. I have a solid foundation in HTML, CSS,
-and JavaScript and I am currently learning backend technologies and databases.
-I enjoy working on real-world projects, solving problems, and continuously improving
-my technical skills. I am actively preparing for internships where I can learn,
-grow, and contribute as a developer.
-  </p>
-</section>
-
-<!-- SKILLS -->
-<section class="skills" id="skills">
-  <h2>Skills</h2>
-  <div class="skill-box">
-    <span>HTML</span>
-    <span>CSS</span>
-    <span>JavaScript</span>
-    <span>Java</span>
-    <span>Git</span>
-    <span>GitHub</span>
-  
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact">
-  <h2>Contact</h2>
-  <p>Email: patelpiyush90804@gmail.com</p>
-  <p>Phone: +91 9430807369</p>
-</section>
-
-<footer>
-  © 2026 Piyush Kumar
-</footer>
+    <!-- FIXED SOCIAL SIDEBAR -->
+    <div class="connect">
+        <a href="https://www.linkedin.com/in/piyush-kumar02/" title="LinkedIn">
+            <img src="https://img.magnific.com/premium-vector/linkedin-app-icon-world-s-largest-professional-network-social-networking-jobs-careers_277909-476.jpg?semt=ais_hybrid&w=740&q=80" alt="LinkedIn">
+        </a>
+        <a href="#" title="WhatsApp">
+            <img src="https://static.vecteezy.com/system/resources/previews/024/398/617/non_2x/whatsapp-logo-icon-isolated-on-transparent-background-free-png.png" alt="WhatsApp">
+        </a>
+        <a href="#" title="Instagram">
+            <img src="https://img.magnific.com/premium-vector/modern-badge-logo-instagram-icon_578229-124.jpg?semt=ais_hybrid&w=740&q=80" alt="Instagram">
+        </a>
+    </div>
 
 </body>
 </html>
